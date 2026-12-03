@@ -1958,5 +1958,181 @@
     "word_type": "SUFFIX",
     "priority": 8,
     "meaning": "セント（貨幣単位）"
+  },
+  {
+    "surface": "ChatGPT",
+    "pronunciation": "チャットジーピーティー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "OpenAIの対話型AI"
+  },
+  {
+    "surface": "OpenAI",
+    "pronunciation": "オープンエーアイ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "AI研究開発企業"
+  },
+  {
+    "surface": "VOICEVOX",
+    "pronunciation": "ボイスボックス",
+    "accent_type": 4,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "音声合成ソフトウェア"
+  },
+  {
+    "surface": "Remotion",
+    "pronunciation": "リモーション",
+    "accent_type": 2,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "Reactによる動画制作フレームワーク"
+  },
+  {
+    "surface": "SVG",
+    "pronunciation": "エスブイジー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "ベクター画像形式"
+  },
+  {
+    "surface": "Live2D",
+    "pronunciation": "ライブツーディー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "2Dキャラクターアニメーション技術"
+  },
+  {
+    "surface": "VRM",
+    "pronunciation": "ブイアールエム",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "3Dアバター用ファイル形式"
+  },
+  {
+    "surface": "WebGL",
+    "pronunciation": "ウェブジーエル",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "ブラウザ向けグラフィックスAPI"
+  },
+  {
+    "surface": "FFmpeg",
+    "pronunciation": "エフエフエムペグ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "映像・音声処理ツール"
+  },
+  {
+    "surface": "GitHub",
+    "pronunciation": "ギットハブ",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "ソフトウェア開発プラットフォーム"
+  },
+  {
+    "surface": "Codex",
+    "pronunciation": "コーデックス",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "OpenAIのコーディング支援AI"
+  },
+  {
+    "surface": "YouTube",
+    "pronunciation": "ユーチューブ",
+    "accent_type": 3,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "動画共有サービス"
+  },
+  {
+    "surface": "2D",
+    "pronunciation": "ツーディー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "二次元"
+  },
+  {
+    "surface": "3D",
+    "pronunciation": "スリーディー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "三次元"
+  },
+  {
+    "surface": "PNG",
+    "pronunciation": "ピーエヌジー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "画像ファイル形式"
+  },
+  {
+    "surface": "MP4",
+    "pronunciation": "エムピーフォー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "動画コンテナ形式"
+  },
+  {
+    "surface": "API",
+    "pronunciation": "エーピーアイ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "アプリケーションプログラミングインターフェース"
+  },
+  {
+    "surface": "Canvas",
+    "pronunciation": "キャンバス",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "描画用のキャンバス"
+  },
+  {
+    "surface": "Google Drive",
+    "pronunciation": "グーグルドライブ",
+    "accent_type": 4,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "クラウドストレージサービス"
+  },
+  {
+    "surface": "JSON",
+    "pronunciation": "ジェイソン",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "データ記述形式"
+  },
+  {
+    "surface": "React",
+    "pronunciation": "リアクト",
+    "accent_type": 2,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "UIライブラリ"
+  },
+  {
+    "surface": "AI",
+    "pronunciation": "エーアイ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "人工知能"
   }
 ]
