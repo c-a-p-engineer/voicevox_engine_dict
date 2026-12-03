@@ -1,5 +1,37 @@
 [
   {
+    "surface": "2D",
+    "pronunciation": "ツーディー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "二次元"
+  },
+  {
+    "surface": "3D",
+    "pronunciation": "スリーディー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "三次元"
+  },
+  {
+    "surface": "AI",
+    "pronunciation": "エーアイ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "人工知能"
+  },
+  {
+    "surface": "API",
+    "pronunciation": "エーピーアイ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "アプリケーションプログラミングインターフェース"
+  },
+  {
     "surface": "Attraction",
     "pronunciation": "アトラクション",
     "accent_type": 1,
@@ -40,6 +72,14 @@
     "meaning": "猫。哺乳類で、家庭で飼われることが多い動物。"
   },
   {
+    "surface": "Canvas",
+    "pronunciation": "キャンバス",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "描画用のキャンバス"
+  },
+  {
     "surface": "Captain",
     "pronunciation": "キャプテン",
     "accent_type": 1,
@@ -62,6 +102,22 @@
     "word_type": "ADJECTIVE",
     "priority": 7,
     "meaning": "魅力的な（英語の形容詞、口語的な短縮形）"
+  },
+  {
+    "surface": "ChatGPT",
+    "pronunciation": "チャットジーピーティー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "OpenAIの対話型AI"
+  },
+  {
+    "surface": "Codex",
+    "pronunciation": "コーデックス",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "OpenAIのコーディング支援AI"
   },
   {
     "surface": "Creative",
@@ -120,6 +176,14 @@
     "meaning": "ヨーロッパ大陸。"
   },
   {
+    "surface": "FFmpeg",
+    "pronunciation": "エフエフエムペグ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "映像・音声処理ツール"
+  },
+  {
     "surface": "Fare",
     "pronunciation": "フェア",
     "accent_type": 1,
@@ -168,12 +232,28 @@
     "meaning": "ベルギーの作家（1854年-1927年）。同性愛をテーマにした作品『エスカル・ヴィゴール（Escal Vigor）』で知られる。"
   },
   {
+    "surface": "GitHub",
+    "pronunciation": "ギットハブ",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "ソフトウェア開発プラットフォーム"
+  },
+  {
     "surface": "Good",
     "pronunciation": "グッド",
     "accent_type": 1,
     "word_type": "ADJECTIVE",
     "priority": 8,
     "meaning": "良い（英語の形容詞）"
+  },
+  {
+    "surface": "Google Drive",
+    "pronunciation": "グーグルドライブ",
+    "accent_type": 4,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "クラウドストレージサービス"
   },
   {
     "surface": "Hail, quake stiles",
@@ -232,6 +312,14 @@
     "meaning": "英語圏の姓や地名。特にアメリカの作家ワシントン・アーヴィング（Washington Irving）で知られる。"
   },
   {
+    "surface": "JSON",
+    "pronunciation": "ジェイソン",
+    "accent_type": 1,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "データ記述形式"
+  },
+  {
     "surface": "Kyokai",
     "pronunciation": "キョーカイ",
     "accent_type": 3,
@@ -246,6 +334,14 @@
     "word_type": "COMMON_NOUN",
     "priority": 8,
     "meaning": "女性、貴婦人（英語の名詞）"
+  },
+  {
+    "surface": "Live2D",
+    "pronunciation": "ライブツーディー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "2Dキャラクターアニメーション技術"
   },
   {
     "surface": "Lo. unexpected mort",
@@ -278,6 +374,14 @@
     "word_type": "PROPER_NOUN",
     "priority": 5,
     "meaning": "ウィリアム・G・ハッチソン編纂の、タバコに関する詩集。"
+  },
+  {
+    "surface": "MP4",
+    "pronunciation": "エムピーフォー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "動画コンテナ形式"
   },
   {
     "surface": "Maja desnuda",
@@ -336,6 +440,22 @@
     "meaning": "1つ（英語の数詞）"
   },
   {
+    "surface": "OpenAI",
+    "pronunciation": "オープンエーアイ",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "AI研究開発企業"
+  },
+  {
+    "surface": "PNG",
+    "pronunciation": "ピーエヌジー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "画像ファイル形式"
+  },
+  {
     "surface": "Pathos",
     "pronunciation": "パソス",
     "accent_type": 1,
@@ -368,12 +488,36 @@
     "meaning": "レフ・トルストイの短編小説『ポリクーチカ』。ロシアの農奴制度を背景にした物語で、農奴ポリクーチカの生涯を描いた作品。"
   },
   {
+    "surface": "React",
+    "pronunciation": "リアクト",
+    "accent_type": 2,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "UIライブラリ"
+  },
+  {
     "surface": "Reginald Scot",
     "pronunciation": "レジナルドッスコット",
     "accent_type": 4,
     "word_type": "PROPER_NOUN",
     "priority": 5,
     "meaning": "16世紀イングランドの著述家。著書『The Discoverie of Witchcraft』で魔女裁判を批判した。"
+  },
+  {
+    "surface": "Remotion",
+    "pronunciation": "リモーション",
+    "accent_type": 2,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "Reactによる動画制作フレームワーク"
+  },
+  {
+    "surface": "SVG",
+    "pronunciation": "エスブイジー",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "ベクター画像形式"
   },
   {
     "surface": "Sadistic",
@@ -480,6 +624,22 @@
     "meaning": "上位の段階や高いレベルを示す、比喩的な表現。"
   },
   {
+    "surface": "VOICEVOX",
+    "pronunciation": "ボイスボックス",
+    "accent_type": 4,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "音声合成ソフトウェア"
+  },
+  {
+    "surface": "VRM",
+    "pronunciation": "ブイアールエム",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "3Dアバター用ファイル形式"
+  },
+  {
     "surface": "Walt",
     "pronunciation": "ウォルト",
     "accent_type": 1,
@@ -502,6 +662,14 @@
     "word_type": "PROPER_NOUN",
     "priority": 10,
     "meaning": "アメリカ合衆国の地名および人名。首都ワシントンD.C.やアメリカ初代大統領ジョージ・ワシントン（George Washington）に関連する名称。"
+  },
+  {
+    "surface": "WebGL",
+    "pronunciation": "ウェブジーエル",
+    "accent_type": 0,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "ブラウザ向けグラフィックスAPI"
   },
   {
     "surface": "White",
@@ -550,6 +718,14 @@
     "word_type": "PROPER_NOUN",
     "priority": 10,
     "meaning": "ニューヨークの一部（地名）"
+  },
+  {
+    "surface": "YouTube",
+    "pronunciation": "ユーチューブ",
+    "accent_type": 3,
+    "word_type": "PROPER_NOUN",
+    "priority": 9,
+    "meaning": "動画共有サービス"
   },
   {
     "surface": "a certain",
@@ -1958,181 +2134,5 @@
     "word_type": "SUFFIX",
     "priority": 8,
     "meaning": "セント（貨幣単位）"
-  },
-  {
-    "surface": "ChatGPT",
-    "pronunciation": "チャットジーピーティー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "OpenAIの対話型AI"
-  },
-  {
-    "surface": "OpenAI",
-    "pronunciation": "オープンエーアイ",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "AI研究開発企業"
-  },
-  {
-    "surface": "VOICEVOX",
-    "pronunciation": "ボイスボックス",
-    "accent_type": 4,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "音声合成ソフトウェア"
-  },
-  {
-    "surface": "Remotion",
-    "pronunciation": "リモーション",
-    "accent_type": 2,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "Reactによる動画制作フレームワーク"
-  },
-  {
-    "surface": "SVG",
-    "pronunciation": "エスブイジー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "ベクター画像形式"
-  },
-  {
-    "surface": "Live2D",
-    "pronunciation": "ライブツーディー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "2Dキャラクターアニメーション技術"
-  },
-  {
-    "surface": "VRM",
-    "pronunciation": "ブイアールエム",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "3Dアバター用ファイル形式"
-  },
-  {
-    "surface": "WebGL",
-    "pronunciation": "ウェブジーエル",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "ブラウザ向けグラフィックスAPI"
-  },
-  {
-    "surface": "FFmpeg",
-    "pronunciation": "エフエフエムペグ",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "映像・音声処理ツール"
-  },
-  {
-    "surface": "GitHub",
-    "pronunciation": "ギットハブ",
-    "accent_type": 1,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "ソフトウェア開発プラットフォーム"
-  },
-  {
-    "surface": "Codex",
-    "pronunciation": "コーデックス",
-    "accent_type": 1,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "OpenAIのコーディング支援AI"
-  },
-  {
-    "surface": "YouTube",
-    "pronunciation": "ユーチューブ",
-    "accent_type": 3,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "動画共有サービス"
-  },
-  {
-    "surface": "2D",
-    "pronunciation": "ツーディー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "二次元"
-  },
-  {
-    "surface": "3D",
-    "pronunciation": "スリーディー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "三次元"
-  },
-  {
-    "surface": "PNG",
-    "pronunciation": "ピーエヌジー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "画像ファイル形式"
-  },
-  {
-    "surface": "MP4",
-    "pronunciation": "エムピーフォー",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "動画コンテナ形式"
-  },
-  {
-    "surface": "API",
-    "pronunciation": "エーピーアイ",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "アプリケーションプログラミングインターフェース"
-  },
-  {
-    "surface": "Canvas",
-    "pronunciation": "キャンバス",
-    "accent_type": 1,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "描画用のキャンバス"
-  },
-  {
-    "surface": "Google Drive",
-    "pronunciation": "グーグルドライブ",
-    "accent_type": 4,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "クラウドストレージサービス"
-  },
-  {
-    "surface": "JSON",
-    "pronunciation": "ジェイソン",
-    "accent_type": 1,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "データ記述形式"
-  },
-  {
-    "surface": "React",
-    "pronunciation": "リアクト",
-    "accent_type": 2,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "UIライブラリ"
-  },
-  {
-    "surface": "AI",
-    "pronunciation": "エーアイ",
-    "accent_type": 0,
-    "word_type": "PROPER_NOUN",
-    "priority": 9,
-    "meaning": "人工知能"
   }
 ]
